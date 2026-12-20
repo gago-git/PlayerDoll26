@@ -1,0 +1,32 @@
+# Build outputs
+**/target/
+/Output_Addons/
+*.class
+dependency-reduced-pom.xml
+
+# IDE & Editor files
+*.iml
+.idea/
+.vscode/
+*.code-workspace
+.classpath
+.project
+.settings/
+.github/modernize/
+
+# Logs & JVM crash dumps
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local project docs, assets & Modrinth drafts
+playerdoll26.md
+playerdoll26-icon.png
+MODRINTH_DESCRIPTION.en.md
+MODRINTH_DESCRIPTION.pt-BR.md
+MODRINTH_DESCRIPTION*.md

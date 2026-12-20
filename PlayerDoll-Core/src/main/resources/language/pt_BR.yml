@@ -1,0 +1,338 @@
+# Auto Updates if version is not equal to plugin hardcoded value
+version: 34
+
+###
+# &0 black
+# &1 dark_blue
+# &2 dark_green
+# &3 dark_aqua
+# &4 dark_red
+# &5 dark_purple
+# &6 gold
+# &7 gray
+# &8 dark_gray
+# &9 blue
+# &a green
+# &b aqua
+# &c red
+# &d light_purple
+# &e yellow
+# &f white
+#
+# &k obfuscated
+# &l bold
+# &m strikethrough
+# &n underline
+# &o italic
+# &r reset
+#
+# $n new line (For overlay Text display & Lang file only)
+###
+
+MessagePrefix: '&e[&6PlayerDoll&e]&r'
+#Commands
+
+# All strings under Message group will display Plugin prefix when send message
+Message:
+# Commands execution message
+  no-permission: '&cSem permissao para executar [%a%] em [%b%]'
+  require-player: '&cComando deve ser executado por um jogador'
+  no-target: '&cAlvo nao encontrado'
+  multi-select: '&cUso de @ nao permitido neste comando'
+  not-owner: '&cVoce nao e o dono'
+# Create cmd
+  long-name: '&cO nome da Doll deve ter no maximo 15 caracteres'
+  regex-fail: '&cO nome da Doll deve conter [A-Z][a-z][0-9][_]'
+  preserved-name: '&cEste nome e reservado, tente outro'
+  dupe-name: '&cNome de Doll duplicado'
+  max-create: '&cLimite de criacao atingido'
+  success-create: '&aDoll criada com sucesso'
+  skin-name: '&cNome do jogador deve ter entre 3 e 16 caracteres'
+# Give cmd
+  player-offline: '&cJogador esta offline'
+  self-give: '&cNao e possivel transferir para voce mesmo'
+  doll-give: '&cNao e possivel transferir para uma Doll'
+  cannot-create: '&cJogador nao tem permissao para criar Doll'
+# Pset cmd
+  doll-pset: '&cNao e possivel definir permissao pessoal para Doll'
+# Spawn cmd
+  in-world: '&cDoll ja esta spawnada'
+  max-capacity: '&cServidor lotado de Dolls'
+  null-uuid: '&cDoll com UUID nulo, contate um Admin'
+  spawn-error: '&cA Doll %a% falhou ao spawnar, tente novamente mais tarde'
+  spawn-success: '&aDoll spawnada com sucesso'
+# Jump cmd
+  self-jump: '&cJump nao e suportado para acao em si mesmo'
+# Lookat cmd
+  empty-lookat: '&cNenhuma entidade encontrada no cursor'
+# Doll Join Event
+  owner-offline: '&cPrefixo e sufixo padrao usados porque o dono esta offline'
+# Disconnect Event
+  doll-disconnect: '&9Doll %a% desconectada'
+
+# Version Query
+  ver-query: '&7Plugin esta rodando na versao %a%'
+# Reloaded plugin
+  reloaded: '&eRecarregado'
+# Exp
+  exp-overflow: '&cEXP atingiu limite inteiro, abortado'
+# Skin cmd
+  skin-loading: '&eCarregando skin [%a%]...'
+  skin-applied: '&aSkin da Doll %a% alterada para [%b%]'
+  skin-reset: '&eSkin da Doll %a% redefinida para o padrao'
+  skin-not-found: '&cNao foi possivel encontrar a skin [%a%]'
+  skin-menu-requires-online: '&cA Doll %a% precisa estar online para abrir o menu de skins (use /doll skin <doll> <skin> para Dolls offline)'
+  skin-input-prompt: '&eClique aqui para digitar o nome de uma skin ou URL para a Doll %a%'
+  skin-url-no-permission: '&cVoce nao tem permissao para aplicar skins por URL'
+  skin-url-requires-sr: '&cSkins por URL exigem o plugin SkinsRestorer'
+
+
+control-button:
+  back: '&fvoltar'
+  hint: '&2Clique esquerdo para ativar$n&cClique direito para desativar'
+  prev: '&fPagina anterior'
+  curr: '&fAtual:%a%/%b%'
+  next: '&fProxima pagina'
+
+inv-name:
+  backpack: "&l&eMochila de %a%"
+  data: "&l&eDados de %a%"
+  gset: "&l&eConfiguracoes de %a% para todos"
+  pset: "&l&eConfiguracoes de %a% para %b%"
+  info: '&l&e%a%'
+  set: "&l&eConfiguracoes de %a%"
+  skin: "&l&eSkin de %a%"
+
+info:
+  set: '&9Configuracoes'
+  gset: '&9Configuracoes globais'
+  data: '&9Dados'
+  skin: '&9Skin'
+  skin-hint: '&7Atual: &f%a%$n&eClique para abrir o seletor de skins'
+  offline: '&cOffline'
+  remove: '&cRemover'
+  remove-hint: 'Todos os dados da Doll (EXP, inventario, ender chest)$nSerao perdidos!'
+
+  uuid: '&eUUID:%a%'
+  owner: '&5Dono:%a% (%b%)'
+  hp: '&4Vida:%a%/%b%'
+  hunger: '&2Fome:%a%/%b%'
+  gamemode: '&7Modo de jogo:%a%'
+
+
+set-menu:
+  echest:
+    name: 'Ender Chest'
+    desc: '&fPermitir acesso ao Ender Chest para jogadores'
+  invulnerable:
+    name: 'Invulneravel'
+    desc: "&fDefine a Doll imune a dano e projeteis, ficando nao agressiva$nPode receber dano de jogador em modo Criativo nas versoes mais novas."
+  hostility:
+    name: 'Hostilidade'
+    desc: "&fDefine se mobs vao focar na Doll"
+  pushable:
+    name: 'Empurravel'
+    desc: "&fDefine se a Doll pode ser movida por colisao"
+  gravity:
+    name: 'Gravidade'
+    desc: "&fDefine se a Doll cai no ar"
+  glow:
+    name: 'Brilho'
+    desc: "&fAtiva efeito de destaque"
+  large_step_size:
+    name: 'Passo alto'
+    desc: "&fSobe blocos de ate 1.0 ou 0.6"
+  phantom:
+    name: 'Spawn de Phantom'
+    desc: '&fAtiva spawn de phantom na Doll'
+  join_at_start:
+    name: 'Entrar ao iniciar'
+    desc: '&fDefine se a Doll entra automaticamente ao iniciar o servidor'
+  hide_from_list:
+    name: 'Ocultar da lista'
+    desc: '&fDefine se a Doll fica oculta no tab complete do comando info'
+  pickable:
+    name: 'Pode pegar itens'
+    desc: '&fDefine se a Doll pode pegar itens'
+  real_player_tick_update:
+    name: 'Real Player Tick (Entity Update)'
+    desc: '&fDefine se a Doll faz tick na fase de rede ou na fase de entidade'
+  real_player_tick_action:
+    name: 'Real Player Tick (Action)'
+    desc: '&fDefine se a Doll faz tick na fase de task assincrona ou na fase de entidade'
+  admin:
+    name: 'Admin'
+    desc: '&fAtiva acesso total no menu'
+  inv:
+    name: 'Inventario'
+    desc: '&fDefine acesso do jogador ao inventario da Doll'
+  attack:
+    name: 'Attack'
+    desc: "&fDefine comando Attack"
+  use:
+    name: 'Use'
+    desc: "&fDefine comando Use"
+  mount:
+    name: 'Mount'
+    desc: "&fDefine comando Mount"
+  dismount:
+    name: 'Dismount'
+    desc: "&fDefine comando Dismount"
+  copy:
+    name: 'Copy'
+    desc: "&fDefine comando Copy"
+  despawn:
+    name: 'Despawn'
+    desc: "&fDefine comando Despawn"
+  drop:
+    name: 'Drop'
+    desc: "&fDefine comando Drop"
+  exp:
+    name: 'Exp'
+    desc: "&fDefine comando Exp"
+  gset:
+    name: 'Gset'
+    desc: "&fDefine comando Gset"
+  jump:
+    name: 'Jump'
+    desc: "&fDefine comando Jump"
+  look:
+    name: 'Look'
+    desc: "&fDefine comando Look"
+  lookat:
+    name: 'Lookat'
+    desc: "&fDefine comando Lookat"
+  menu:
+    name: 'Menu'
+    desc: "&fDefine comando Menu"
+  move:
+    name: 'Move'
+    desc: "&fDefine comando Move"
+  pset:
+    name: 'Pset'
+    desc: "&fDefine comando Pset"
+  set:
+    name: 'Set'
+    desc: "&fDefine comando Set"
+  skin:
+    name: 'Skin'
+    desc: "&fDefine comando Skin e menu de skins"
+  slot:
+    name: 'Slot'
+    desc: "&fDefine comando Slot"
+  sneak:
+    name: 'Sneak'
+    desc: "&fDefine comando Sneak"
+  spawn:
+    name: 'Spawn'
+    desc: "&fDefine comando Spawn"
+  sprint:
+    name: 'Sprint'
+    desc: "&fDefine comando Sprint"
+  stop:
+    name: 'Stop'
+    desc: "&fDefine comando Stop"
+  strafe:
+    name: 'Strafe'
+    desc: "&fDefine comando Strafe"
+  swap:
+    name: 'Swap'
+    desc: "&fDefine comando Swap"
+  tp:
+    name: 'Tp'
+    desc: "&fDefine comando Tp"
+  turn:
+    name: 'Turn'
+    desc: "&fDefine comando Turn"
+  unsneak:
+    name: 'Unsneak'
+    desc: "&fDefine comando Unsneak"
+  unsprint:
+    name: 'Unsprint'
+    desc: "&fDefine comando Unsprint"
+# Not a command
+  hidden:
+    name: 'Oculta'
+    desc: "&fDefine visibilidade da Doll para o jogador"
+
+inv-menu:
+  inv: '&7Inventario'
+  real-inv: '&7Inventario real'
+  echest: '&dEnder Chest'
+  level: '&ePonto de EXP'
+
+  level-display: '&eNivel:%a%'
+  level-get: "&aClique para pegar pontos de EXP$nClique esquerdo: adiciona direto$nClique direito: como orb$nSem Shift: 1 nivel$nCom Shift: todos os niveis"
+
+skin-menu:
+  loading: '&eCarregando skins...'
+  empty-title: '&cNenhuma skin disponivel'
+  empty-sr-recommendations: '&7As recomendacoes do SkinsRestorer ainda estao carregando ou desativadas.$n&7Tente novamente em instantes ou use as outras abas.'
+  empty-sr: '&7Nenhuma skin customizada ou favorita encontrada no SkinsRestorer.$n&7Crie com /sr createcustom <nome> <url>$n&7ou explore a aba Galeria SkinsRestorer.'
+  sr-not-installed: '&7SkinsRestorer nao esta instalado neste servidor.$n&7Instale o SkinsRestorer para galeria, skins customizadas e URLs,$n&7ou use as abas Catalogo / Jogadores Online.'
+  empty-catalog: '&7Nenhuma skin configurada em skins.yml.$n&7Edite plugins/PlayerDoll/skins.yml$n&7e rode /doll misc reload config.'
+  empty-online: '&7Nenhuma skin de jogador online disponivel agora.'
+  tab-sr-rec: '&eGaleria SkinsRestorer'
+  tab-sr-rec-desc: '&7Status: %a%$n&fExplorar as skins recomendadas do SkinsRestorer'
+  tab-sr: '&eCustom & Favoritos (SR)'
+  tab-sr-desc: '&7Status: %a%$n&fSkins customizadas do servidor, favoritos e historico'
+  sr-status-ok: '&aConectado (v%a%)'
+  sr-status-missing: '&cNao instalado'
+  tab-catalog: '&eCatalogo do Servidor'
+  tab-catalog-desc: '&fSkins definidas em plugins/PlayerDoll/skins.yml'
+  tab-online: '&eJogadores Online'
+  tab-online-desc: '&fCopiar a skin atual de qualquer jogador online'
+  use-self: '&aUsar Minha Skin'
+  use-self-desc: '&7Aplicar sua skin atual (SkinsRestorer ou Mojang)$n&7nesta Doll'
+  input-custom: '&bDigitar Nome ou URL'
+  input-custom-desc: '&7Clique para receber um atalho no chat para$n&f/doll skin <doll> <nome|url>'
+  input-hover: '&eClique para preencher: &f%a%'
+  reset: '&cResetar Skin'
+  reset-desc: '&7Restaurar esta Doll para a skin padrao'
+  current-skin: '&7Skin Atual: &f%a%'
+  current-default: 'Padrao'
+  source-label: '&7Origem: &f%a%'
+  variant-label: '&7Modelo: &f%a%'
+  variant-classic: 'Classico (Steve)'
+  variant-slim: 'Fino (Alex)'
+  equipped: '&a✔ Equipada atualmente'
+  click-apply: '&eClique para aplicar nesta Doll'
+  src-sr-rec: 'Galeria SkinsRestorer'
+  src-sr-custom: 'SkinsRestorer Customizada'
+  src-sr-fav: 'Favorito SkinsRestorer'
+  src-sr-cache: 'SkinsRestorer Cache'
+  src-sr-url: 'SkinsRestorer URL'
+  src-catalog: 'Catalogo (skins.yml)'
+  src-online: 'Jogador Online'
+  src-mojang: 'Mojang'
+
+
+info-cmd:
+  name: 'Doll: '
+  uuid: 'UUID: '
+  status-online: Online
+  status-offline: Offline
+  owner: 'Dono: '
+  doll-setting: '[Configuracoes da Doll]'
+  g-setting: '[Configuracoes Globais]'
+
+cmd-hover:
+  action-main: 'Item na mao principal: %a%'
+  action-off: 'Item na mao secundaria: %a%'
+  despawn: 'Pos: [%a% %b% %c%]'
+  dismount: 'Montando: %a%'
+  exp: 'Nivel: %a%'
+  give: 'Dono: %a%'
+  gset: 'Ativado:'
+  look: 'Direcao: %a%'
+  mount: 'Montando: %a%'
+  pset: 'Sendo definido:'
+  remove: 'Dono: %a%'
+  set: 'Ativado:'
+  skin: 'Skin Atual: %a%'
+  slot: 'Slot de mao: %a%'
+  sneak: 'Agachado: %a%'
+  spawn: 'Dono: %a%'
+  sprint: 'Correndo: %a%'
+  tp: 'Pos: [%a% %b% %c%]'
+  turn: 'Direcao: %a%'

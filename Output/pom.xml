@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>me.autobot</groupId>
+        <artifactId>PlayerDoll-Parent</artifactId>
+        <version>4.0.0</version>
+    </parent>
+    <artifactId>Output</artifactId>
+
+    <properties>
+        <maven.compiler.source>25</maven.compiler.source>
+        <maven.compiler.target>25</maven.compiler.target>
+        <maven.compiler.release>25</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <unobf.addons.dir>${project.basedir}/../Output_Addons/Unobfuscated</unobf.addons.dir>
+        <folia.bundle.addon>${project.basedir}/../Output_Addons/Addon-Folia.jar</folia.bundle.addon>
+        <universal.jar>${project.build.directory}/PlayerDoll-${project.parent.version}.jar</universal.jar>
+        <universal.output.dir>${project.basedir}/../Output_Addons</universal.output.dir>
+        <universal.bundle.dir>${project.build.directory}/bundled-addons-universal</universal.bundle.dir>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>PlayerDoll-API</artifactId>
+            <version>${project.parent.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>PlayerDoll-Core</artifactId>
+            <version>${project.parent.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Folia</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Wrapper-26</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Doll-v26_1</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Doll-v26_2</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Doll-v26_3</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Doll-v26_4</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <finalName>PlayerDoll-Main-${project.parent.version}</finalName>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-shade-plugin</artifactId>
+                <version>3.6.0</version>
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>shade</goal>
+                        </goals>
+                        <configuration>
+                            <filters>
+                                <filter>
+                                    <artifact>me.autobot:*</artifact>
+                                    <excludes>
+                                        <exclude>META-INF/*.MF</exclude>
+                                    </excludes>
+                                </filter>
+                            </filters>
+                            <createDependencyReducedPom>false</createDependencyReducedPom>
+                            <minimizeJar>false</minimizeJar>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-antrun-plugin</artifactId>
+                <version>3.1.0</version>
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>run</goal>
+                        </goals>
+                        <configuration>
+                            <target>
+                                <delete dir="${universal.bundle.dir}"/>
+                                <mkdir dir="${universal.bundle.dir}/bundled-addons"/>
+
+                                <copy file="${project.build.directory}/${project.build.finalName}.jar" tofile="${universal.jar}"/>
+
+                                <copy file="${folia.bundle.addon}" tofile="${universal.bundle.dir}/bundled-addons/Addon-Folia.jar"/>
+                                <copy file="${unobf.addons.dir}/Addon-Wrapper-26.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-26.jar"/>
+                                <copy file="${unobf.addons.dir}/Addon-Doll-v26_1.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v26_1.jar"/>
+                                <copy file="${unobf.addons.dir}/Addon-Doll-v26_2.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v26_2.jar"/>
+                                <copy file="${unobf.addons.dir}/Addon-Doll-v26_3.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v26_3.jar"/>
+                                <copy file="${unobf.addons.dir}/Addon-Doll-v26_4.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v26_4.jar"/>
+
+                                <echo file="${universal.bundle.dir}/bundled-addons/index.txt">Addon-Folia.jar
+Addon-Wrapper-26.jar
+Addon-Doll-v26_1.jar
+Addon-Doll-v26_2.jar
+Addon-Doll-v26_3.jar
+Addon-Doll-v26_4.jar</echo>
+
+                                <zip destfile="${universal.jar}" update="true">
+                                    <zipfileset dir="${universal.bundle.dir}/bundled-addons" prefix="bundled-addons"/>
+                                </zip>
+
+                                <mkdir dir="${universal.output.dir}"/>
+                                <copy file="${universal.jar}" tofile="${universal.output.dir}/PlayerDoll-${project.parent.version}.jar"/>
+                            </target>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+        <resources>
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>true</filtering>
+            </resource>
+        </resources>
+    </build>
+
+</project>
