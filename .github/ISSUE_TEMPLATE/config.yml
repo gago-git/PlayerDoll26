@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: PlayerDoll26 Wiki (English & Português)
+    url: https://github.com/gago-git/PlayerDoll26/wiki
+    about: Check installation steps, commands, permissions, SkinsRestorer setup, and known issues before opening a report.
+  - name: Releases & Downloads
+    url: https://github.com/gago-git/PlayerDoll26/releases
+    about: Make sure you are using the latest universal JAR for your Minecraft & Java version (v4.0.0 for 26.1–26.4.1 / Java 25+, or v3.1.0 for 1.21.0–1.21.11 / Java 21+).
