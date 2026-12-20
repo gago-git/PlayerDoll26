@@ -2,7 +2,10 @@
 
 Standalone Fake Player ("Doll") plugin for **Paper, Purpur, Spigot, and Folia** — featuring **1 single universal JAR per Java line**, automatic version/mapping/platform detection, and optional **SkinsRestorer** integration with an in-game **4-tab Skin Picker GUI**.
 
-[Releases](https://github.com/gago-git/PlayerDoll26/releases) • [Modrinth](https://modrinth.com/plugin/playerdoll) • [Documentation Wiki (EN / PT-BR)](https://github.com/gago-git/PlayerDoll26/blob/v3.1.x/docs/README.md) • [Changelog](https://github.com/gago-git/PlayerDoll26/blob/v3.1.x/CHANGELOG.md)
+[![modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/plugin/playerdoll26)
+[![documentation](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/documentation/ghpages_vector.svg)](https://github.com/gago-git/PlayerDoll26/blob/v3.1.x/docs/README.md)
+
+[Releases](https://github.com/gago-git/PlayerDoll26/releases)
 
 ---
 
@@ -16,7 +19,7 @@ This repository keeps `main` clean as an overview hub, while source code is orga
 | **`v4.0.0`** | **`26.1` – `26.4.1`** | **Java 25+** | `PlayerDoll-4.0.0.jar` | [`v4.0.x`](https://github.com/gago-git/PlayerDoll26/tree/v4.0.x) | Paper, Purpur, Spigot, Folia *(unobfuscated)* |
 
 > **Built-in languages**: English (`default`) and Brazilian Portuguese (`pt_BR` / `pt-br`).
-
+[Changelog](https://github.com/gago-git/PlayerDoll26/blob/v3.1.x/CHANGELOG.md)
 ---
 
 ## Quick Installation (1 Single Universal JAR — 100% Automatic)
