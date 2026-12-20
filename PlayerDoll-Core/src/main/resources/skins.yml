@@ -1,0 +1,20 @@
+# PlayerDoll26 Skin Catalog (skins.yml)
+# Skins configured here appear in the "Catalog" tab of /doll skin <doll>.
+# Works both WITH SkinsRestorer (custom skin names, Mojang usernames, or image URLs)
+# and WITHOUT SkinsRestorer (Mojang usernames).
+#
+# Examples:
+# skins:
+#   worker:
+#     name: "&eMiner"
+#     skin: "Notch"          # SkinsRestorer custom skin name, Mojang username, or https://... URL
+#     variant: "classic"     # classic or slim
+#   guard:
+#     name: "&bCastle Guard"
+#     skin: "guard_custom"   # SkinsRestorer custom skin created via /sr createcustom
+#     variant: "classic"
+#
+# Shorthand format is also supported:
+#   builder: "MHF_Steve"
+
+skins: {}

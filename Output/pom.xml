@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>me.autobot</groupId>
+        <artifactId>PlayerDoll-Parent</artifactId>
+        <version>3.1.0</version>
+    </parent>
+    <artifactId>Output</artifactId>
+    <version>${project.parent.version}</version>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <universal.jar>${project.build.directory}/PlayerDoll-${project.parent.version}.jar</universal.jar>
+        <universal.output.dir>${project.basedir}/../Output_Addons</universal.output.dir>
+        <universal.bundle.dir>${project.build.directory}/bundled-addons-universal</universal.bundle.dir>
+        <bundle.mojang.dir>${project.basedir}/../Output_Addons/Mojang</bundle.mojang.dir>
+        <bundle.spigot.dir>${project.basedir}/../Output_Addons/Spigot</bundle.spigot.dir>
+        <bundle.folia.addon>${project.basedir}/../Output_Addons/Addon-Folia.jar</bundle.folia.addon>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>PlayerDoll-API</artifactId>
+            <version>${project.parent.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>PlayerDoll-Core</artifactId>
+            <version>${project.parent.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Folia</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Doll-v1_21_0-1_21_1</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Doll-v1_21_2-1_21_3</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Doll-v1_21_4</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Doll-v1_21_5</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Doll-v1_21_6A</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Doll-v1_21_7-1_21_8</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Doll-v1_21_9</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Doll-v1_21_10</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Doll-v1_21_11</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Wrapper-1_20_2-1_21_1</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Wrapper-1_21_2-1_21_4</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Wrapper-1_21_5</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Wrapper-1_21_6</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Wrapper-1_21_7_1_21_8</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Wrapper-1_21_9</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Wrapper-1_21_10</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>me.autobot</groupId>
+            <artifactId>Addon-Wrapper-1_21_11</artifactId>
+            <version>${project.parent.version}</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <finalName>PlayerDoll-Main-${project.parent.version}</finalName>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.11.0</version>
+                <configuration>
+                    <source>${maven.compiler.source}</source>
+                    <target>${maven.compiler.target}</target>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-shade-plugin</artifactId>
+                <version>3.4.1</version>
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>shade</goal>
+                        </goals>
+                        <configuration>
+                            <filters>
+                                <filter>
+                                    <artifact>me.autobot:*</artifact>
+                                    <excludes>
+                                        <exclude>META-INF/*.MF</exclude>
+                                    </excludes>
+                                </filter>
+                            </filters>
+                            <createDependencyReducedPom>false</createDependencyReducedPom>
+                            <minimizeJar>false</minimizeJar>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-antrun-plugin</artifactId>
+                <version>3.1.0</version>
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>run</goal>
+                        </goals>
+                        <configuration>
+                            <target>
+                                <delete dir="${universal.bundle.dir}"/>
+                                <mkdir dir="${universal.bundle.dir}/bundled-addons"/>
+
+                                <copy file="${project.build.directory}/${project.build.finalName}.jar" tofile="${universal.jar}"/>
+
+                                <!-- Folia Scheduler Addon (extracted only on Folia) -->
+                                <copy file="${bundle.folia.addon}" tofile="${universal.bundle.dir}/bundled-addons/Addon-Folia.jar"/>
+
+                                <!-- Mojang-mapped addons (Paper / Purpur / Folia 1.21.0 - 1.21.11) -->
+                                <copy file="${bundle.mojang.dir}/Addon-Doll-v1_21_0-1_21_1-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_0-1_21_1-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Doll-v1_21_2-1_21_3-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_2-1_21_3-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Doll-v1_21_4-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_4-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Doll-v1_21_5-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_5-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Doll-v1_21_6A-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_6A-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Doll-v1_21_7-1_21_8-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_7-1_21_8-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Doll-v1_21_9-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_9-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Doll-v1_21_10-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_10-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Doll-v1_21_11-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_11-Mojang.jar"/>
+
+                                <copy file="${bundle.mojang.dir}/Addon-Wrapper-1_20_2-1_21_1-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_20_2-1_21_1-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Wrapper-1_21_2-1_21_4-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_2-1_21_4-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Wrapper-1_21_5-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_5-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Wrapper-1_21_6-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_6-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Wrapper-1_21_7_1_21_8-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_7_1_21_8-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Wrapper-1_21_9-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_9-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Wrapper-1_21_10-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_10-Mojang.jar"/>
+                                <copy file="${bundle.mojang.dir}/Addon-Wrapper-1_21_11-Mojang.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_11-Mojang.jar"/>
+
+                                <!-- Spigot-mapped addons (Spigot 1.21.0 - 1.21.11) -->
+                                <copy file="${bundle.spigot.dir}/Addon-Doll-v1_21_0-1_21_1-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_0-1_21_1-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Doll-v1_21_2-1_21_3-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_2-1_21_3-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Doll-v1_21_4-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_4-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Doll-v1_21_5-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_5-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Doll-v1_21_6A-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_6A-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Doll-v1_21_7-1_21_8-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_7-1_21_8-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Doll-v1_21_9-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_9-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Doll-v1_21_10-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_10-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Doll-v1_21_11-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Doll-v1_21_11-Spigot.jar"/>
+
+                                <copy file="${bundle.spigot.dir}/Addon-Wrapper-1_20_2-1_21_1-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_20_2-1_21_1-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Wrapper-1_21_2-1_21_4-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_2-1_21_4-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Wrapper-1_21_5-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_5-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Wrapper-1_21_6-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_6-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Wrapper-1_21_7_1_21_8-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_7_1_21_8-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Wrapper-1_21_9-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_9-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Wrapper-1_21_10-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_10-Spigot.jar"/>
+                                <copy file="${bundle.spigot.dir}/Addon-Wrapper-1_21_11-Spigot.jar" tofile="${universal.bundle.dir}/bundled-addons/Addon-Wrapper-1_21_11-Spigot.jar"/>
+
+                                <echo file="${universal.bundle.dir}/bundled-addons/index.txt">Addon-Folia.jar
+Addon-Doll-v1_21_0-1_21_1-Mojang.jar
+Addon-Doll-v1_21_2-1_21_3-Mojang.jar
+Addon-Doll-v1_21_4-Mojang.jar
+Addon-Doll-v1_21_5-Mojang.jar
+Addon-Doll-v1_21_6A-Mojang.jar
+Addon-Doll-v1_21_7-1_21_8-Mojang.jar
+Addon-Doll-v1_21_9-Mojang.jar
+Addon-Doll-v1_21_10-Mojang.jar
+Addon-Doll-v1_21_11-Mojang.jar
+Addon-Wrapper-1_20_2-1_21_1-Mojang.jar
+Addon-Wrapper-1_21_2-1_21_4-Mojang.jar
+Addon-Wrapper-1_21_5-Mojang.jar
+Addon-Wrapper-1_21_6-Mojang.jar
+Addon-Wrapper-1_21_7_1_21_8-Mojang.jar
+Addon-Wrapper-1_21_9-Mojang.jar
+Addon-Wrapper-1_21_10-Mojang.jar
+Addon-Wrapper-1_21_11-Mojang.jar
+Addon-Doll-v1_21_0-1_21_1-Spigot.jar
+Addon-Doll-v1_21_2-1_21_3-Spigot.jar
+Addon-Doll-v1_21_4-Spigot.jar
+Addon-Doll-v1_21_5-Spigot.jar
+Addon-Doll-v1_21_6A-Spigot.jar
+Addon-Doll-v1_21_7-1_21_8-Spigot.jar
+Addon-Doll-v1_21_9-Spigot.jar
+Addon-Doll-v1_21_10-Spigot.jar
+Addon-Doll-v1_21_11-Spigot.jar
+Addon-Wrapper-1_20_2-1_21_1-Spigot.jar
+Addon-Wrapper-1_21_2-1_21_4-Spigot.jar
+Addon-Wrapper-1_21_5-Spigot.jar
+Addon-Wrapper-1_21_6-Spigot.jar
+Addon-Wrapper-1_21_7_1_21_8-Spigot.jar
+Addon-Wrapper-1_21_9-Spigot.jar
+Addon-Wrapper-1_21_10-Spigot.jar
+Addon-Wrapper-1_21_11-Spigot.jar</echo>
+
+                                <zip destfile="${universal.jar}" update="true">
+                                    <zipfileset dir="${universal.bundle.dir}/bundled-addons" prefix="bundled-addons"/>
+                                </zip>
+
+                                <mkdir dir="${universal.output.dir}"/>
+                                <copy file="${universal.jar}" tofile="${universal.output.dir}/PlayerDoll-${project.parent.version}.jar"/>
+                            </target>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+        <resources>
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>true</filtering>
+            </resource>
+        </resources>
+    </build>
+
+</project>
