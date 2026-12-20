@@ -1,48 +1,44 @@
 ---
 name: Bug report
-about: Create a report to help us improve
-title: ''
+about: Report a bug or crash in PlayerDoll26
+title: '[Bug] '
 labels: bug
 assignees: ''
 
 ---
 
 **Describe the bug**
-A clear and concise description of what the bug is.
+A clear and concise description of what happened.
 
- - Minecraft Version
- - Plugin Version
- - Server Jar name and version
- - Proxy name in use
- - Server Log
+**Environment**
+- **PlayerDoll26 Version**: *(e.g. `4.0.0` or `3.1.0`)*
+- **Minecraft Version**: *(e.g. `26.4.1` or `1.21.11`)*
+- **Server Platform & Build**: *(Paper / Purpur / Spigot / Folia — exact `/version` output)*
+- **Java Version**: *(e.g. `Java 25` or `Java 21`)*
+- **SkinsRestorer Version (if installed)**: *(e.g. `15.12.7` or `None`)*
+- **Proxy (if any)**: *(e.g. `Velocity` or `None`)*
 
 **To Reproduce**
 Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. Scroll down to '....'
-4. See error
+1. Run command '...'
+2. Click on '...'
+3. Observe error
 
 **Expected behavior**
 A clear and concise description of what you expected to happen.
 
-**Server Setting**
-State if you changed some uncommon settings
-i.e. Whitelist, Online-mode, specific server-mod settings
+**Server & Doll Settings**
+- Unusual `server.properties` or `config.yml` settings *(e.g. `online-mode`, `white-list`, `force-proxy-ip`, `convert-player`, `skin-live-apply-mode`)*
+- Active Doll flags *(e.g. `hostility`, `gravity`, `join_at_start`)*
 
-**Setting of Doll**
-Doll's current setting. From config or GUI. This might be helpful when clarifing the problem
-i.e. Hostility = true / Gravity: false
+**Server Log (`latest.log`)**
+Please attach or paste the full startup log and stacktrace (e.g. via https://mclo.gs):
+```text
+Paste relevant log lines here
+```
 
 **Screenshots or Videos**
 If applicable, add screenshots or videos to help explain your problem.
 
-**Related Setup (If your problem is related to 3rd parties)**
-- Resource Packs
-- Server Properties
-- Others
-
-**Context in code (If applicable)**
-
 **Additional context**
-Add any other context about the problem here.
+Add any other context, installed plugins, or resource packs related to the issue.
